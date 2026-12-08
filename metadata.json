@@ -1,0 +1,6 @@
+{
+  "name": "Al-Ilm Educational Academy",
+  "description": "Online 1-on-1 Quran reading with Tajweed, Noorani Qaida, Alima & Islamic courses, plus Primary level English and Urdu coaching with flexible student scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
